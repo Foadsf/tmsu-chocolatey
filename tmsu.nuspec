@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>tmsu</id>
+    <version>0.8.0.20260210</version> <packageSourceUrl>https://github.com/Foadsf/TMSU</packageSourceUrl>
+    <owners>FoadS</owners>
+    <title>TMSU (Windows Native)</title>
+    <authors>Paul Ruane</authors>
+    <projectUrl>https://github.com/oniony/TMSU</projectUrl>
+    <copyright>Copyright © 2011-2018 Paul Ruane</copyright>
+    <licenseUrl>https://raw.githubusercontent.com/oniony/TMSU/master/COPYING.md</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/oniony/TMSU</projectSourceUrl>
+    <docsUrl>https://github.com/oniony/TMSU/wiki</docsUrl>
+    <bugTrackerUrl>https://github.com/oniony/TMSU/issues</bugTrackerUrl>
+    <tags>tmsu file-tagging cli go admin</tags>
+    <summary>TMSU lets you tag your files and access them from other applications.</summary>
+    <description>
+TMSU is a tool for tagging your files. It provides a simple command-line tool for applying tags and a virtual file system to give you a tag-based view of your files from within any other program.
+
+NOTE: This Windows build currently disables the virtual file system (VFS) features due to a lack of native FUSE support on Windows. However, all core tagging and querying functionalities are fully operational.
+    </description>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
