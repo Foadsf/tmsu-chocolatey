@@ -5,7 +5,7 @@
     <version>0.8.0.20261226</version>
     <packageSourceUrl>https://github.com/Foadsf/tmsu-chocolatey</packageSourceUrl>
     <owners>Foadsf</owners>
-    <title>TMSU (Windows Native)</title>
+    <title>TMSU (Unofficial Windows Native Build)</title>
     <authors>Paul Ruane, Foad S. Farimani</authors>
     <projectUrl>https://github.com/Foadsf/TMSU</projectUrl>
     <copyright>Copyright (c) 2011-2026 Paul Ruane and contributors</copyright>
@@ -13,12 +13,12 @@
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <docsUrl>https://github.com/Foadsf/TMSU#readme</docsUrl>
     <bugTrackerUrl>https://github.com/Foadsf/TMSU/issues</bugTrackerUrl>
-    <releaseNotes>https://github.com/Foadsf/TMSU/releases/tag/v0.8.0-test.2</releaseNotes>
+    <releaseNotes>https://github.com/Foadsf/TMSU/releases/tag/v0.8.0</releaseNotes>
     <tags>tmsu file-tagging cli go admin</tags>
-    <summary>TMSU lets you tag your files and query them from the command line (Windows native build).</summary>
-    <description>TMSU is a tool for tagging your files. It provides a simple command-line interface for applying tags and querying files by tag.
+    <summary>Unofficial Windows native build of TMSU for tagging and querying files from the command line.</summary>
+    <description>TMSU is a tool for tagging your files and querying them by tag from the command line.
 
-This package installs the Windows native build from the Foadsf/TMSU fork (forked from oniony/TMSU).
+**Unofficial Windows Build Notice:** This package installs an unofficial Windows native build maintained in the Foadsf/TMSU fork (https://github.com/Foadsf/TMSU), forked from upstream oniony/TMSU (https://github.com/oniony/TMSU). Upstream oniony/TMSU has not published a release since v0.7.5 (2019), does not ship Windows binaries, and has GitHub Issues disabled on the upstream repository.
 
 NOTE: The virtual file system (VFS) feature is disabled in this Windows build due to lack of native FUSE support on Windows. All core tagging, querying, and database functionalities are operational.</description>
   </metadata>

@@ -1,6 +1,6 @@
 $ErrorActionPreference = 'Stop'
 
-$url64 = 'https://github.com/Foadsf/TMSU/releases/download/v0.8.0-test.2/tmsu-windows-installer.exe'
+$url64 = 'https://github.com/Foadsf/TMSU/releases/download/v0.8.0/tmsu-windows-installer.exe'
 
 $packageArgs = @{
     packageName    = $env:ChocolateyPackageName
